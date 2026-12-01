@@ -1,6 +1,6 @@
 # fable-barato
 
-[![Seu Fable mais barato](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-fable-barato/guia/)
+[![Seu Fable mais barato](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-fable-barato/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -57,4 +57,4 @@ Para escolher modelo e esforço por tarefa (inclusive de cada ajudante), use o [
 
 ## Licença
 
-MIT. Grátis no [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-fable-barato).
+MIT. Grátis no [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-fable-barato/guia/index.html).
