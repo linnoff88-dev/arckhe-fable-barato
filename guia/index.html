@@ -5,25 +5,26 @@
      hrefs do seletor ../ e ../es/ (ou ../en/), e imagens assets/ -> ../assets/. -->
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>fable-barato — Descobri o documento que mostra como reduzir o custo do Fable 5.2</title>
 <meta name="description" content="Kit gratuito para Claude Code: o documento oficial da Anthropic sobre custo do Fable 5.2, medido na prática. Busca no Haiku 22 a 48 vezes mais barata, quando dividir o trabalho, revisor Fable e auditoria.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-fable-barato/
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-fable-barato/
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-fable-barato/
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -54,7 +55,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   nav .links a.sec{white-space:nowrap}
   @media(max-width:1300px){nav .links{gap:14px;font-size:.86rem}}
@@ -92,7 +93,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -243,7 +244,7 @@
   .doc{position:relative;background:#f4efe3;color:#1d1a14;border-radius:10px;padding:26px 24px 20px;margin:18px 0;box-shadow:0 24px 60px -30px #000;overflow:hidden}
   .doc h3{font-family:Sora;font-size:1rem;margin:0 0 .3em;color:#1d1a14}
   .doc .src{font-size:.82rem;color:#5b5446;margin:0 0 .8em}
-  .doc .src a{color:#854d0e}
+  .doc .src a{color:#6C67BD}
   .doc blockquote{margin:.6em 0;padding:.2em 0 .2em 14px;border-left:3px solid #b91c1c;font-size:.95rem;color:#2a251c}
   .doc blockquote em{display:block;font-style:normal;color:#5b5446;font-size:.86rem;margin-top:.25em}
   .stamp{position:absolute;top:14px;right:-6px;transform:rotate(9deg);border:3px solid #b91c1c;color:#b91c1c;font-family:Sora;font-weight:800;font-size:.72rem;letter-spacing:.12em;padding:.35em .7em;border-radius:6px;opacity:.85;background:rgba(244,239,227,.7)}
@@ -275,7 +276,7 @@
     <a class="sec" href="#tecnico">Kit (técnico)</a>
     <span class="lang"><a class="on" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/fable-barato" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-fable-barato" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -288,17 +289,17 @@
       <p class="lead">Numa sessêo com o Fable, toda busca de arquivo que o Claude Code faz roda num modelo caro e come o seu limite sem você ver. A própria Anthropic publicou como evitar. Eu testei: com o <strong>fable-barato</strong>, um kit que põe essa busca no modelo mais barato, ela ficou de 22 a 48 vezes mais barata, com a mesma resposta.</p>
       <div class="cta">
         <a class="btn" href="#documento">Ver o documento</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/fable-barato" target="_blank" rel="noopener">Ver no GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-fable-barato" target="_blank" rel="noopener">Ver no GitHub</a>
       </div>
     </div>
-    <figure><img src="assets/banner.jpg" alt="Seu Fable mais barato: o documento oficial da Anthropic, testado. Folha com carimbo vermelho DOCUMENTO OFICIAL ANTHROPIC"></figure>
+    <figure><img src="../capa/capa.png" alt="Seu Fable mais barato: o documento oficial da Anthropic, testado. Folha com carimbo vermelho DOCUMENTO OFICIAL ANTHROPIC"></figure>
   </div>
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
   <span class="chip">Em resumo</span>
   <p>O Fable 5.2 é o modelo mais forte da Anthropic e também o mais caro: cada token de entrada e de saída custa o dobro do Opus. Quem usa o Claude Code pela assinatura gasta o limite do Fable bem mais rápido do que imagina, porque parte do trabalho roda em modelos que você nêo escolheu. A Anthropic publicou um documento explicando onde está esse gasto e como cortar. Este guia mostra o que o documento diz, o que nós medimos na prática e o <strong>fable-barato</strong>: um kit gratuito que você instala em um minuto no Claude Code.</p>
-  <figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/banner-grade.jpg" alt="Seu Fable mais barato: o que a Anthropic mediu e o que nós medimos. Documento oficial, busca no Haiku, quando dividir, revisor Fable, auditoria, maestro v2" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/../capa/capa.png" alt="Seu Fable mais barato: o que a Anthropic mediu e o que nós medimos. Documento oficial, busca no Haiku, quando dividir, revisor Fable, auditoria, maestro v2" loading="lazy" style="width:100%;display:block"></figure>
 </div></section>
 
 <section id="video"><div class="wrap">
@@ -376,7 +377,7 @@
     <div class="card"><h3>5. Fable para julgar, nêo para tudo</h3><p>Deixe o Opus fazer o trabalho e chame o Fable só para revisar o que é crítico. Sem exagero: o documento mediu um modelo forte como conselheiro e o ganho foi pequeno, 1,7 ponto por cerca de 2,1 vezes o custo.</p></div>
     <div class="card"><h3>6. Audite a cada modelo novo</h3><p>Instruçêo escrita para um modelo antigo faz o novo trabalhar a mais. A Anthropic mediu 14% de economia só com essa revisêo.</p></div>
   </div>
-  <p class="mut" style="margin-top:16px">Quer que o Claude escolha o modelo e o esforço por você? Isso fica no nível 2 do kit, o <a href="https://linnoff88-dev.github.io/ uma skill que olha a tarefa e diz qual modelo e qual esforço usar, agora atualizada para o Fable 5.2. <a href="#maestro">Como usar ↓</a></p>
+  <p class="mut" style="margin-top:16px">Quer que o Claude escolha o modelo e o esforço por você? Isso fica no nível 2 do kit, o <a href="https://linnoff88-dev.github.io/arckhe-fable-barato/ uma skill que olha a tarefa e diz qual modelo e qual esforço usar, agora atualizada para o Fable 5.2. <a href="#maestro">Como usar ↓</a></p>
 </div></section>
 
 <div id="tecnico" class="techhead"><div class="wrap">
@@ -414,7 +415,7 @@
     <h3>Baixe e instale</h3>
     <p>Instala no seu usuário (vale para todos os projetos). Se você já tiver um <code>Explore.md</code> ou um CLAUDE.md, ganham backup com o final <code>.bak-fable-barato</code>. Rodar de novo nêo duplica nada.</p>
 <pre><span class="c"># opçêo A: para todos os seus projetos (~/.claude)</span>
-<span class="k">git clone https://github.com/linnoff88-dev/fable-barato ~/fable-barato</span>
+<span class="k">git clone https://github.com/linnoff88-dev/arckhe-fable-barato ~/fable-barato</span>
 <span class="k">~/arckhe-fable-barato/instalar.sh</span></pre>
 <pre><span class="c"># opçêo B: só num projeto (grava .claude/ e CLAUDE.md dentro dele)</span>
 <span class="k">cd ~/meu-projeto</span>
@@ -473,7 +474,7 @@
   <div class="wrap">
     <div class="pill">Claude Code 2.1.325</div><div class="pill">bash + Python 3</div><div class="pill">medido em 15/11/2026</div>
     <p style="margin-top:18px">fable-barato — o documento oficial da Anthropic, testado ·
-      <a href="https://github.com/linnoff88-dev/fable-barato">linnoff88-dev/fable-barato</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-fable-barato">linnoff88-dev/fable-barato</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>
