@@ -362,7 +362,7 @@
     <tr><td>Fable leading Sonnet helpers</td><td>US$ 0.83</td><td>US$ 1.01</td><td>maximum in all 4</td></tr>
   </table>
   <p style="margin-top:14px">Same score for all three. <strong>Leading helpers cost 1.6× to 1.8× as much as Fable alone and 2.4× to 4.4× as much as Opus alone</strong>, and generally took longer. Both tasks fit in one session, exactly the case where the document says splitting loses. We didn't test work larger than a context window, where the document says splitting may win.</p>
-  <p class="mut">An honest note: on the 20 modules, my checker marked 19 out of 20 in all six runs. The mistake was mine: one test expected “Back”, while the written rule says “Back”, which is what all six produced. I corrected the checker (<a href="https://github.com/linnoff88-dev/fable-barato/blob/main/medicao/resultados/tres-jeitos-vinte-modulos-20261115-042648/NOTA.md">note in the results</a>).</p>
+  <p class="mut">An honest note: on the 20 modules, my checker marked 19 out of 20 in all six runs. The mistake was mine: one test expected “Back”, while the written rule says “Back”, which is what all six produced. I corrected the checker (<a href="https://github.com/linnoff88-dev/arckhe-fable-barato/blob/main/medicao/resultados/tres-jeitos-vinte-modulos-20261115-042648/NOTA.md">note in the results</a>).</p>
 </div></section>
 
 <section id="regras"><div class="wrap">
@@ -415,10 +415,10 @@
     <p>Installs for your user (applies to all projects). If you already have an <code>Explore.md</code> or CLAUDE.md, it backs them up with the suffix <code>.bak-fable-barato</code>. Running it again won't duplicate anything.</p>
 <pre><span class="c"># option A: for all your projects (~/.claude)</span>
 <span class="k">git clone https://github.com/linnoff88-dev/fable-barato ~/fable-barato</span>
-<span class="k">~/fable-barato/instalar.sh</span></pre>
+<span class="k">~/arckhe-fable-barato/instalar.sh</span></pre>
 <pre><span class="c"># option B: for one project only (writes .claude/ and CLAUDE.md inside it)</span>
 <span class="k">cd ~/meu-projeto</span>
-<span class="k">~/fable-barato/instalar.sh --projeto</span></pre>
+<span class="k">~/arckhe-fable-barato/instalar.sh --projeto</span></pre>
   </div></div>
 
   <div class="step"><div class="b">2</div><div>
@@ -441,8 +441,8 @@
   <div class="step"><div class="b">4</div><div>
     <h3>Undo</h3>
     <p>Removes the rules block, skill, and reviewer, and restores your old <code>Explore.md</code>, if you had one. The <code>CLAUDE.md.bak-fable-barato</code> copy is kept.</p>
-<pre><span class="k">~/fable-barato/instalar.sh --desfazer</span>                          <span class="c"># option A</span>
-<span class="k">cd ~/meu-projeto &amp;&amp; ~/fable-barato/instalar.sh --desfazer --projeto</span>   <span class="c"># option B</span></pre>
+<pre><span class="k">~/arckhe-fable-barato/instalar.sh --desfazer</span>                          <span class="c"># option A</span>
+<span class="k">cd ~/meu-projeto &amp;&amp; ~/arckhe-fable-barato/instalar.sh --desfazer --projeto</span>   <span class="c"># option B</span></pre>
   </div></div>
 </div></section>
 
@@ -459,13 +459,13 @@
   <span class="chip">Repeat the measurements</span>
   <h2>Measure in <span class="amb">your</span> project</h2>
   <p class="sub">The scripts run through your subscription in a temporary folder (they don't read your CLAUDE.md, hooks, or plugins). They use little of your limit: the search costs a few equivalent cents per run; the three approaches cost up to US$ 1 per run. Without <code>PEDIDO</code>, the search looks for something that exists only in the test project (<a href="https://github.com/linnoff88-dev/esforco-medido">esforco-medido</a>: clone it and pass its folder to repeat our measurement); with <code>GABARITO=arquivo.txt</code> (one expected answer per line), the summary gives you the score.</p>
-<pre><span class="k">cd ~/fable-barato/medicao</span>
+<pre><span class="k">cd ~/arckhe-fable-barato/medicao</span>
 <span class="k">PEDIDO=</span><span class="s">"Use the Explore subagent (do not search yourself) to find where X is defined. Reply only with path:line."</span> \
   <span class="k">./medir-explore.sh</span> <span class="s">~/meu-projeto</span> 3 fable medium   <span class="c"># replace X with something from your project</span>
 <span class="k">./medir-3jeitos.sh</span> <span class="s">tarefas/carrinho</span> 2                 <span class="c"># Fable alone, Opus alone, Fable leading</span>
 <span class="k">./medir-3jeitos.sh</span> <span class="s">tarefas/vinte-modulos</span> 2
 <span class="k">cat</span> <span class="s">resultados/*/resumo.md</span></pre>
-  <p class="mut">The raw results of these measurements are in <a href="https://github.com/linnoff88-dev/fable-barato/tree/main/medicao/resultados">medicao/resultados</a>.</p>
+  <p class="mut">The raw results of these measurements are in <a href="https://github.com/linnoff88-dev/arckhe-fable-barato/tree/main/medicao/resultados">medicao/resultados</a>.</p>
 </div></section>
 </div>
 

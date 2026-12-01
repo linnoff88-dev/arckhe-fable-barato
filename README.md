@@ -1,8 +1,8 @@
 # fable-barato
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -36,7 +36,7 @@ Os valores sêÂ£o o "equivalente de API" que o Claude Code informa (na assin
 | `agentes/Explore.md` | Substitui a busca embutida: sêÂ³ leitura, `model: haiku`, `effort: medium` |
 | `agentes/revisor-fable.md` | RevisêÂ£o final no Fable 5.2 (high), sêÂ³ quando vocêÂª pede "revisêÂ£o fable" |
 | `regras/QUANDO-DIVIDIR.md` | Bloco para o CLAUDE.md: modelo padrêÂ£o, modelo por tipo de ajudante, quando dividir, briefing de 5 itens |
-| `skill/fable-barato/SKILL.md` | `/fable-barato status`, `auditar` e `dividir <tarefa>` |
+| `skill/arckhe-fable-barato/SKILL.md` | `/fable-barato status`, `auditar` e `dividir <tarefa>` |
 | `auditar/PROMPT.md` | Auditoria do ambiente sem mudar nada (rodar no Fable a cada modelo novo) |
 | `instalar.sh` | Instala, reinstala sem duplicar (com backup) e desfaz |
 | `medicao/` | Scripts para refazer as mediêÂ§êÂµes no seu projeto |
@@ -46,14 +46,14 @@ Os valores sêÂ£o o "equivalente de API" que o Claude Code informa (na assin
 | # | Passo | Comando | Quem |
 |---|---|---|---|
 | 1 | Baixar o kit | `git clone https://github.com/linnoff88-dev/fable-barato ~/fable-barato` | ê°Å¸Â§Â  vocêÂª |
-| 2 | Instalar: para todos os projetos, ou sêÂ³ num projeto | `~/fable-barato/instalar.sh` ou `cd ~/meu-projeto && ~/fable-barato/instalar.sh --projeto` | ê¢Å¡â¢ê¯Â¸Â script |
+| 2 | Instalar: para todos os projetos, ou sêÂ³ num projeto | `~/arckhe-fable-barato/instalar.sh` ou `cd ~/meu-projeto && ~/arckhe-fable-barato/instalar.sh --projeto` | ê¢Å¡â¢ê¯Â¸Â script |
 | 3 | Conferir a busca no Haiku | no Claude Code: peêÂ§a uma busca, rode `/tasks` e `/fable-barato status` | ê°Å¸Â§Â  vocêÂª |
 | 4 | Trabalhar no dia a dia | a regra do CLAUDE.md orienta modelo, esforêÂ§o e quando dividir | ê°Å¸Â¤â Claude Code |
 | 5 | Decidir se divide uma tarefa grande | `/fable-barato dividir "<tarefa>"` | ê°Å¸Â¤â Claude Code |
 | 6 | RevisêÂ£o final de trabalho importante | `revisêÂ£o fable` | ê°Å¸Â¤â Claude Code (Fable) |
 | 7 | Auditar a cada modelo novo | `/fable-barato auditar` ê¢â â responder `aplica` | ê°Å¸Â§Â  vocêÂª + ê°Å¸Â¤â |
-| 8 | Medir (opcional, Linux) | `cd ~/fable-barato/medicao && PEDIDO="..." ./medir-explore.sh ~/meu-projeto 3 fable medium` | ê¢Å¡â¢ê¯Â¸Â script |
-| 9 | Desfazer | `~/fable-barato/instalar.sh --desfazer` (ou `--desfazer --projeto` dentro do projeto) | ê¢Å¡â¢ê¯Â¸Â script |
+| 8 | Medir (opcional, Linux) | `cd ~/arckhe-fable-barato/medicao && PEDIDO="..." ./medir-explore.sh ~/meu-projeto 3 fable medium` | ê¢Å¡â¢ê¯Â¸Â script |
+| 9 | Desfazer | `~/arckhe-fable-barato/instalar.sh --desfazer` (ou `--desfazer --projeto` dentro do projeto) | ê¢Å¡â¢ê¯Â¸Â script |
 
 Testes do kit (nunca tocam o seu `~/.claude`): `bash tests/rodar.sh`.
 
@@ -68,6 +68,6 @@ MIT. GrêÂ¡tis no [ARCKHê AI](https://ARCKHê AI).
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>

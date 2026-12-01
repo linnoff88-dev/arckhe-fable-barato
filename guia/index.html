@@ -362,7 +362,7 @@
     <tr><td>Fable chefiando ajudantes Sonnet</td><td>US$ 0,83</td><td>US$ 1,01</td><td>máxima nas 4</td></tr>
   </table>
   <p style="margin-top:14px">Mesma nota nos três. <strong>Chefiar ajudantes custou de 1,6× a 1,8× o Fable sozinho e de 2,4× a 4,4× o Opus sozinho</strong>, e em geral demorou mais. As duas tarefas cabiam numa sessêo, que é exatamente o caso em que o documento diz que dividir perde. Nêo testamos trabalho maior que uma janela de contexto, onde o documento diz que dividir pode ganhar.</p>
-  <p class="mut">Uma nota honesta: nos 20 módulos, o meu checador marcou 19 de 20 nas seis rodadas. O erro era meu: um teste esperava “De volta”, e a regra escrita pede “De Volta”, que foi o que os seis fizeram. Corrigi o checador (<a href="https://github.com/linnoff88-dev/fable-barato/blob/main/medicao/resultados/tres-jeitos-vinte-modulos-20261115-042648/NOTA.md">nota nos resultados</a>).</p>
+  <p class="mut">Uma nota honesta: nos 20 módulos, o meu checador marcou 19 de 20 nas seis rodadas. O erro era meu: um teste esperava “De volta”, e a regra escrita pede “De Volta”, que foi o que os seis fizeram. Corrigi o checador (<a href="https://github.com/linnoff88-dev/arckhe-fable-barato/blob/main/medicao/resultados/tres-jeitos-vinte-modulos-20261115-042648/NOTA.md">nota nos resultados</a>).</p>
 </div></section>
 
 <section id="regras"><div class="wrap">
@@ -415,10 +415,10 @@
     <p>Instala no seu usuário (vale para todos os projetos). Se você já tiver um <code>Explore.md</code> ou um CLAUDE.md, ganham backup com o final <code>.bak-fable-barato</code>. Rodar de novo nêo duplica nada.</p>
 <pre><span class="c"># opçêo A: para todos os seus projetos (~/.claude)</span>
 <span class="k">git clone https://github.com/linnoff88-dev/fable-barato ~/fable-barato</span>
-<span class="k">~/fable-barato/instalar.sh</span></pre>
+<span class="k">~/arckhe-fable-barato/instalar.sh</span></pre>
 <pre><span class="c"># opçêo B: só num projeto (grava .claude/ e CLAUDE.md dentro dele)</span>
 <span class="k">cd ~/meu-projeto</span>
-<span class="k">~/fable-barato/instalar.sh --projeto</span></pre>
+<span class="k">~/arckhe-fable-barato/instalar.sh --projeto</span></pre>
   </div></div>
 
   <div class="step"><div class="b">2</div><div>
@@ -441,8 +441,8 @@
   <div class="step"><div class="b">4</div><div>
     <h3>Desfazer</h3>
     <p>Tira o bloco de regras, a skill e o revisor, e devolve o seu <code>Explore.md</code> antigo, se havia um. A cópia <code>CLAUDE.md.bak-fable-barato</code> fica guardada.</p>
-<pre><span class="k">~/fable-barato/instalar.sh --desfazer</span>                          <span class="c"># opçêo A</span>
-<span class="k">cd ~/meu-projeto &amp;&amp; ~/fable-barato/instalar.sh --desfazer --projeto</span>   <span class="c"># opçêo B</span></pre>
+<pre><span class="k">~/arckhe-fable-barato/instalar.sh --desfazer</span>                          <span class="c"># opçêo A</span>
+<span class="k">cd ~/meu-projeto &amp;&amp; ~/arckhe-fable-barato/instalar.sh --desfazer --projeto</span>   <span class="c"># opçêo B</span></pre>
   </div></div>
 </div></section>
 
@@ -459,13 +459,13 @@
   <span class="chip">Refaça as medições</span>
   <h2>Meça no <span class="amb">seu</span> projeto</h2>
   <p class="sub">Os scripts rodam pela sua assinatura, numa pasta temporária (nêo leem o seu CLAUDE.md, hooks nem plugins). Gastam pouco do limite: a busca, alguns centavos equivalentes por rodada; os 3 jeitos, até US$ 1 por rodada. Sem <code>PEDIDO</code>, a busca procura uma coisa que só existe no projeto de teste (<a href="https://github.com/linnoff88-dev/esforco-medido">esforco-medido</a>: clone e passe a pasta dele para refazer a nossa mediçêo); com <code>GABARITO=arquivo.txt</code> (uma resposta esperada por linha), o resumo dá a nota.</p>
-<pre><span class="k">cd ~/fable-barato/medicao</span>
+<pre><span class="k">cd ~/arckhe-fable-barato/medicao</span>
 <span class="k">PEDIDO=</span><span class="s">"Use the Explore subagent (do not search yourself) to find where X is defined. Reply only with path:line."</span> \
   <span class="k">./medir-explore.sh</span> <span class="s">~/meu-projeto</span> 3 fable medium   <span class="c"># troque X por algo do seu projeto</span>
 <span class="k">./medir-3jeitos.sh</span> <span class="s">tarefas/carrinho</span> 2                 <span class="c"># Fable só, Opus só, Fable chefiando</span>
 <span class="k">./medir-3jeitos.sh</span> <span class="s">tarefas/vinte-modulos</span> 2
 <span class="k">cat</span> <span class="s">resultados/*/resumo.md</span></pre>
-  <p class="mut">Os resultados brutos destas medições estêo em <a href="https://github.com/linnoff88-dev/fable-barato/tree/main/medicao/resultados">medicao/resultados</a>.</p>
+  <p class="mut">Os resultados brutos destas medições estêo em <a href="https://github.com/linnoff88-dev/arckhe-fable-barato/tree/main/medicao/resultados">medicao/resultados</a>.</p>
 </div></section>
 </div>
 

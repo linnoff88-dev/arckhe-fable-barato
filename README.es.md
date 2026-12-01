@@ -30,7 +30,7 @@ Los valores son el «equivalente de API» que informa Claude Code (con la suscri
 | `agentes/Explore.md` | Reemplaza la búsqueda integrada: solo lectura, `model: haiku`, `effort: medium` |
 | `agentes/revisor-fable.md` | Revisión final con Fable 5.2 (high), solo cuando pides «revisión fable» |
 | `regras/QUANDO-DIVIDIR.md` | Bloque para el CLAUDE.md: modelo predeterminado, modelo por tipo de asistente, cuándo dividir, resumen de 5 puntos |
-| `skill/fable-barato/SKILL.md` | `/fable-barato status`, `auditar` y `dividir <tarefa>` |
+| `skill/arckhe-fable-barato/SKILL.md` | `/fable-barato status`, `auditar` y `dividir <tarefa>` |
 | `auditar/PROMPT.md` | Auditoría del entorno sin cambiar nada (ejecutar en Fable con cada modelo nuevo) |
 | `instalar.sh` | Instala, reinstala sin duplicar (con copia de seguridad) y deshace |
 | `medicao/` | Scripts para repetir las mediciones en tu proyecto |
@@ -40,14 +40,14 @@ Los valores son el «equivalente de API» que informa Claude Code (con la suscri
 | # | Paso | Comando | Quién |
 |---|---|---|---|
 | 1 | Descargar el kit | `git clone https://github.com/linnoff88-dev/fable-barato ~/fable-barato` | 🧠 tú |
-| 2 | Instalar: para todos los proyectos o solo en uno | `~/fable-barato/instalar.sh` o `cd ~/meu-projeto && ~/fable-barato/instalar.sh --projeto` | ⚙️ script |
+| 2 | Instalar: para todos los proyectos o solo en uno | `~/arckhe-fable-barato/instalar.sh` o `cd ~/meu-projeto && ~/arckhe-fable-barato/instalar.sh --projeto` | ⚙️ script |
 | 3 | Comprobar la búsqueda en Haiku | En Claude Code: pide una búsqueda, ejecuta `/tasks` y `/fable-barato status` | 🧠 tú |
 | 4 | Trabajar en el día a día | La regla del CLAUDE.md orienta sobre el modelo, el esfuerzo y cuándo dividir | 🤖 Claude Code |
 | 5 | Decidir si dividir una tarea grande | `/fable-barato dividir "<tarefa>"` | 🤖 Claude Code |
 | 6 | Revisión final de un trabajo importante | `revisión fable` | 🤖 Claude Code (Fable) |
 | 7 | Auditar con cada modelo nuevo | `/fable-barato auditar` → responder `aplica` | 🧠 tú + 🤖 |
-| 8 | Medir (opcional, Linux) | `cd ~/fable-barato/medicao && PEDIDO="..." ./medir-explore.sh ~/meu-projeto 3 fable medium` | ⚙️ script |
-| 9 | Deshacer | `~/fable-barato/instalar.sh --desfazer` (o `--desfazer --projeto` dentro del proyecto) | ⚙️ script |
+| 8 | Medir (opcional, Linux) | `cd ~/arckhe-fable-barato/medicao && PEDIDO="..." ./medir-explore.sh ~/meu-projeto 3 fable medium` | ⚙️ script |
+| 9 | Deshacer | `~/arckhe-fable-barato/instalar.sh --desfazer` (o `--desfazer --projeto` dentro del proyecto) | ⚙️ script |
 
 Pruebas del kit (nunca tocan tu `~/.claude`): `bash tests/rodar.sh`.
 

@@ -40,5 +40,5 @@ done
 [ -f "$MD" ] && { [ -f "$MD.bak-fable-barato" ] || cp -p "$MD" "$MD.bak-fable-barato"; }
 tira_bloco || true
 { [ -s "$MD" ] && echo; cat "$KIT/regras/QUANDO-DIVIDIR.md"; } >> "$MD"; echo "regras: $MD (bloco fable-barato)"
-mkdir -p "$SK"; cp "$KIT/skill/fable-barato/SKILL.md" "$SK/"; cp "$KIT/auditar/PROMPT.md" "$SK/AUDITAR.md"; echo "skill: $SK"
+mkdir -p "$SK"; cp "$KIT/skill/arckhe-fable-barato/SKILL.md" "$SK/"; cp "$KIT/auditar/PROMPT.md" "$SK/AUDITAR.md"; echo "skill: $SK"
 echo "pronto. Abra o Claude Code de novo e confira: peça uma busca e rode /tasks — o Explore tem que aparecer no Haiku."

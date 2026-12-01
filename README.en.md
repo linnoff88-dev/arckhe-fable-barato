@@ -30,7 +30,7 @@ The values are the “API equivalent” reported by Claude Code (on a subscripti
 | `agentes/Explore.md` | Replaces built-in search: read-only, `model: haiku`, `effort: medium` |
 | `agentes/revisor-fable.md` | Final review in Fable 5.2 (high), only when you ask for “Fable review” |
 | `regras/QUANDO-DIVIDIR.md` | Block for `CLAUDE.md`: default model, model by helper type, when to split tasks, 5-item brief |
-| `skill/fable-barato/SKILL.md` | `/fable-barato status`, `auditar`, and `dividir <tarefa>` |
+| `skill/arckhe-fable-barato/SKILL.md` | `/fable-barato status`, `auditar`, and `dividir <tarefa>` |
 | `auditar/PROMPT.md` | Environment audit that changes nothing (run in Fable whenever a new model is released) |
 | `instalar.sh` | Installs, reinstalls without duplicating (with backup), and undoes |
 | `medicao/` | Scripts to repeat the measurements in your project |
@@ -40,14 +40,14 @@ The values are the “API equivalent” reported by Claude Code (on a subscripti
 | # | Step | Command | Who |
 |---|---|---|---|
 | 1 | Download the kit | `git clone https://github.com/linnoff88-dev/fable-barato ~/fable-barato` | 🧠 you |
-| 2 | Install: for all projects, or just one project | `~/fable-barato/instalar.sh` or `cd ~/my-project && ~/fable-barato/instalar.sh --projeto` | ⚙️ script |
+| 2 | Install: for all projects, or just one project | `~/arckhe-fable-barato/instalar.sh` or `cd ~/my-project && ~/arckhe-fable-barato/instalar.sh --projeto` | ⚙️ script |
 | 3 | Check the search on Haiku | In Claude Code: ask for a search, run `/tasks` and `/fable-barato status` | 🧠 you |
 | 4 | Work day to day | The `CLAUDE.md` rule guides model and effort selection, and when to split tasks | 🤖 Claude Code |
 | 5 | Decide whether to split a large task | `/fable-barato dividir "<tarefa>"` | 🤖 Claude Code |
 | 6 | Final review of important work | `Fable review` | 🤖 Claude Code (Fable) |
 | 7 | Audit whenever a new model is released | `/fable-barato auditar` → reply `aplica` | 🧠 you + 🤖 |
-| 8 | Measure (optional, Linux) | `cd ~/fable-barato/medicao && PEDIDO="..." ./medir-explore.sh ~/my-project 3 fable medium` | ⚙️ script |
-| 9 | Undo | `~/fable-barato/instalar.sh --desfazer` (or `--desfazer --projeto` inside the project) | ⚙️ script |
+| 8 | Measure (optional, Linux) | `cd ~/arckhe-fable-barato/medicao && PEDIDO="..." ./medir-explore.sh ~/my-project 3 fable medium` | ⚙️ script |
+| 9 | Undo | `~/arckhe-fable-barato/instalar.sh --desfazer` (or `--desfazer --projeto` inside the project) | ⚙️ script |
 
 Kit tests (never touch your `~/.claude`): `bash tests/rodar.sh`.
 
