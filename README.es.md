@@ -57,4 +57,4 @@ Para elegir el modelo y el esfuerzo por tarea (incluidos los de cada asistente),
 
 ## Licencia
 
-MIT. Gratis en [ARCKHÉ AI](https://ARCKHÉ AI).
+MIT. Gratis en [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/).

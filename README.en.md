@@ -57,4 +57,4 @@ To choose a model and effort for each task (including each helper), use [maestro
 
 ## License
 
-MIT. Free on [ARCKHÉ AI](https://ARCKHÉ AI).
+MIT. Free on [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/).
