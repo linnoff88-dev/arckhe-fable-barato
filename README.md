@@ -53,7 +53,7 @@ Testes do kit (nunca tocam o seu `~/.claude`): `bash tests/rodar.sh`.
 
 ## Nível 2: maestro-roteador
 
-Para escolher modelo e esforço por tarefa (inclusive de cada ajudante), use o [maestro-roteador](https://github.com/linnoff88-dev/maestro-roteador), versão 1.3 com as regras do Fable 5.2.
+Para escolher modelo e esforço por tarefa (inclusive de cada ajudante), use o [maestro-roteador](https://github.com/linnoff88-dev/arckhe-maestro-roteador), versão 1.3 com as regras do Fable 5.2.
 
 ## Licença
 

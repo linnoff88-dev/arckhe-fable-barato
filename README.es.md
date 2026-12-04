@@ -1,6 +1,6 @@
 # fable-barato
 
-[![Tu Fable más barato](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-fable-barato/
+[![Tu Fable más barato](https://linnoff88-dev.github.io/arckhe-fable-barato/guia/)](https://linnoff88-dev.github.io/arckhe-fable-barato/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -53,7 +53,7 @@ Pruebas del kit (nunca tocan tu `~/.claude`): `bash tests/rodar.sh`.
 
 ## Nivel 2: maestro-roteador
 
-Para elegir el modelo y el esfuerzo por tarea (incluidos los de cada asistente), usa [maestro-roteador](https://github.com/linnoff88-dev/maestro-roteador), versión 1.3 con las reglas de Fable 5.2.
+Para elegir el modelo y el esfuerzo por tarea (incluidos los de cada asistente), usa [maestro-roteador](https://github.com/linnoff88-dev/arckhe-maestro-roteador), versión 1.3 con las reglas de Fable 5.2.
 
 ## Licencia
 
